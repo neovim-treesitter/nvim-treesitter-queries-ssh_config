@@ -1,7 +1,6 @@
 {
+  "parser_version": "71d2693deadaca8cdc09e38ba41d2f6042da1616",
   "lang": "ssh_config",
   "url": "https://github.com/tree-sitter-grammars/tree-sitter-ssh-config",
-  "semver": false,
-  "parser_version": "71d2693deadaca8cdc09e38ba41d2f6042da1616",
-  "location": null
+  "semver": false
 }
